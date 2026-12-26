@@ -63,7 +63,7 @@ plt.axhline(1.5,color = "orange", linestyle = "--", label = "Target, 1.5")
 plt.axhline(1.0,color = "red", linestyle = "--", label = "Failure, 1.0")
 plt.xlabel("Water level (fraction of slope height)")
 plt.ylabel("Lowest factor of safety")
-plt.legend
+plt.legend()
 plt.savefig("water_search.png", dpi = 300)
 plt.show()
 
