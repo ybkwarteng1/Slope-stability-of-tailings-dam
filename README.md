@@ -40,7 +40,7 @@ These values were assumed, not measured.
 |`slip\_circle.py`|Analyses one slip circle with the ordinary method and Bishop's method, draws the slope, and tests the effect of water on that circle|
 |`water\_search.py`|Tests 248 slip circles at each water level and plots the lowest factor of safety|
 |`verification.py`|Checks the method against a published problem, ACADS 1(a)|
-|`report.pdf`|Full report with the method, results and limitations|
+|`EFFECT OF WATER LEVEL ON THE STABILITY OF A HYPOTHETICAL TAILINGS EMBANKMENT.pdf`|Full report with the method, results and limitations|
 
 ## How to run
 
