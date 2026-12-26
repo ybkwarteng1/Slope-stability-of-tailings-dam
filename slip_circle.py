@@ -103,6 +103,7 @@ for k in range(0,21):
     results.append(F)
     print(water_ratio, round(F,3))
 
+plt.figure()
 plt.plot(ratios,results, color = "blue", label = "Bishop FS")
 plt.axhline(1.5, color= "orange", linestyle="--", label="Target,1.5")
 plt.axhline(1.0, color = "red", linestyle="--", label="Failure, 1.0")
